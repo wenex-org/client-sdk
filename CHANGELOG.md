@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-18
+
 ### Fixed
 
 - README's getting-started steps count 1–3 instead of 1, 3, 4. @vhidvz
@@ -23,6 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - initial release 🎉​🎊​.
 
-[unreleased]: https://github.com/wenex-org/client-sdk/compare/1.0.1...HEAD
+[unreleased]: https://github.com/wenex-org/client-sdk/compare/1.0.2...HEAD
+[1.0.2]: https://github.com/wenex-org/client-sdk/compare/1.0.1...1.0.2
 [1.0.1]: https://github.com/wenex-org/client-sdk/compare/1.0.0...1.0.1
 [1.0.0]: https://github.com/wenex-org/client-sdk/releases/tag/1.0.0
